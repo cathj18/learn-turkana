@@ -1,0 +1,24 @@
+{
+  "name": "Learn Turkana",
+  "short_name": "Learn Turkana",
+  "description": "English and Turkana phrasebook, translation finder, study cards and cultural notes.",
+  "lang": "en",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f6f0",
+  "theme_color": "#264839",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
